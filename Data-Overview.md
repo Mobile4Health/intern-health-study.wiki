@@ -15,8 +15,11 @@ sleepDay_merged _2014cohort | 23 users | April, 2015 - Dec 31, 2015 | Daily slee
 
 Documentation:
 FitabaseDataDictionary - Contains a dictionary for information acquired on the fitbit (but not currently in any data set)
+
 IHS_SurveyData_Dictionary1 - Contains a dictionary of most of variables in these data sets
+
 IHSdata_141516_BioList - Contains a list of which users have fitbit and mood data
+
 Yu Fang notes - Describes dataset Yu Fang used for analysis. Has further description of data14all_15BLq1q1_PHQ_Sleep_04182016
 
 Data warnings:
