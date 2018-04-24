@@ -6,5 +6,5 @@ Other Data
 ======
 
 There are data available to us but not analyzed:
-
+|---|---|
 |[Geolocation Data](A-Geolocation): | can compute the time spent in different types of locations (primary/secondary/ ..., or home/work/leisure/); Other characteristics include the daily frequency of changing location types, where it is hypothesized that staying at a single type of location may predict lower mood.
